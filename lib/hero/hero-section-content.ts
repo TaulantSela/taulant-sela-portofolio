@@ -37,7 +37,7 @@ export const heroSectionContent: HeroSectionContent = {
       items: [
         { name: 'Komshi', href: 'https://komshi.taulantsela.com' },
         { name: 'Watchcraft', href: 'https://watchcraft.taulantsela.com' },
-        { name: 'Claude Semaphore', href: 'https://github.com/TaulantSela/claude-semaphore' },
+        { name: 'Vibe Semaphore', href: 'https://github.com/TaulantSela/vibe-semaphore' },
         { name: 'Pack It Up', href: 'https://packitup.taulantsela.com' },
         { name: 'WatchPaper', href: 'https://watchpaper.taulantsela.com' },
         { name: 'Libretto', href: 'https://demo.libretto.taulantsela.com' },

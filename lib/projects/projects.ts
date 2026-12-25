@@ -109,18 +109,18 @@ export const projects: ProjectSource[] = [
       'Maintained the legacy React/Class Components codebase and contributed to the migration to functional React + TypeScript, RTK Query, Tailwind CSS, and reusable Storybook-driven components. Embedded React modules into AEM via Web Components, consumed REST and GraphQL APIs, and wrote unit tests for components shared across brand and market variants.',
   },
   {
-    id: 'claude-semaphore',
+    id: 'vibe-semaphore',
     startedAt: '2026-07',
     updatedAt: '2026-07',
     weight: 82,
-    title: 'Claude Semaphore - Menu Bar Traffic Light',
+    title: 'Vibe Semaphore - Menu Bar Traffic Light',
     role: 'oss',
     tags: ['Go', 'Claude Code Plugin', 'Shell', 'Cross-Platform', 'CI/CD'],
     imageFit: 'contain',
-    image: '/projects/claude-semaphore_logo.svg',
+    image: '/projects/vibe-semaphore_logo.svg',
     links: [
-      { label: 'Website', href: 'https://claude-semaphore.taulantsela.com' },
-      { label: 'GitHub', href: 'https://github.com/TaulantSela/claude-semaphore', icon: 'github' },
+      { label: 'Website', href: 'https://vibe-semaphore.taulantsela.com' },
+      { label: 'GitHub', href: 'https://github.com/TaulantSela/vibe-semaphore', icon: 'github' },
     ],
     description:
       'Published Claude Code plugin that drives a menu-bar traffic light—red when Claude needs you, orange while it works, green when done—visible from any window on macOS, Windows, and Linux.',
