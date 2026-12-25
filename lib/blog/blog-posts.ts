@@ -69,7 +69,7 @@ const allBlogPosts: BlogPost[] = [
     slug: 'introducing-vibe-semaphore',
     title: 'Introducing Vibe Semaphore: A Traffic Light for Claude Code in Your Menu Bar',
     excerpt:
-      "A system-tray traffic light for Claude Code—red when it needs your input, orange while it works, green when the task's done—visible from any window on macOS, Windows, and Linux. Here's the itch it scratches and how the hooks-plus-Go-tray design keeps the light honest.",
+      "A system-tray traffic light for Claude Code and Codex—red when an agent needs your input, orange while it works, green when the task's done—visible from any window on macOS, Windows, and Linux. Here's the itch it scratches and how the hooks-plus-Go-tray design keeps the light honest.",
     date: '2026-07-24T00:00+01:00',
     readTime: '4 min read',
     category: 'Developer Tools',
