@@ -115,7 +115,7 @@ export const projects: ProjectSource[] = [
     weight: 82,
     title: 'Vibe Semaphore - Menu Bar Traffic Light',
     role: 'oss',
-    tags: ['Go', 'Claude Code Plugin', 'Shell', 'Cross-Platform', 'CI/CD'],
+    tags: ['Go', 'Claude Code Plugin', 'Codex Plugin', 'Shell', 'Cross-Platform', 'CI/CD'],
     imageFit: 'contain',
     image: '/projects/vibe-semaphore_logo.svg',
     links: [
@@ -123,9 +123,9 @@ export const projects: ProjectSource[] = [
       { label: 'GitHub', href: 'https://github.com/TaulantSela/vibe-semaphore', icon: 'github' },
     ],
     description:
-      'Published Claude Code plugin that drives a menu-bar traffic light—red when Claude needs you, orange while it works, green when done—visible from any window on macOS, Windows, and Linux.',
+      'Published Claude Code and Codex plugin that drives a menu-bar traffic light—red when your agent needs you, orange while it works, green when done—visible from any window on macOS, Windows, and Linux.',
     context:
-      'Shipped a cross-platform Go tray binary, a shell-hook plugin, and an automated GitHub Actions release pipeline, distributed through the Claude Code plugin marketplace.',
+      'Shipped a cross-platform Go tray binary, a shell-hook plugin, and an automated GitHub Actions release pipeline, distributed through the Claude Code and Codex plugin marketplaces.',
   },
   {
     id: 'pack-it-up',
