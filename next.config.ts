@@ -2,6 +2,16 @@ import createMDX from '@next/mdx';
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
+  // Claude Semaphore was renamed Vibe Semaphore (2026-12); keep links to the old post address working.
+  async redirects() {
+    return [
+      {
+        source: '/blog/introducing-claude-semaphore',
+        destination: '/blog/introducing-vibe-semaphore',
+        permanent: true,
+      },
+    ];
+  },
   images: {
     remotePatterns: [
       {
