@@ -27,7 +27,7 @@ The plugin ships hooks that fire on Claude Code's lifecycle events—prompt subm
 
 #### A Go tray app reads it
 
-A single static **Go** binary (built on [fyne.io/systray](https://github.com/fyne-io/systray)) polls that directory once a second and shows the aggregate state. That's the whole architecture. No network, no telemetry, no account—it reads local files and nothing else. Session files untouched for 12 hours are ignored, so a crashed session can't wedge the light on red.
+A single static **Go** binary (built on [fyne.io/systray](https://github.com/fyne-io/systray)) watches that directory and shows the aggregate state within milliseconds of a change. That's the whole architecture. No telemetry, no account, and the tray never connects anywhere itself: it reads local files and listens only on 127.0.0.1, for sessions on machines you reach over SSH. The plugin talks to GitHub just to download the tray and, at most once a day, to check for a newer release. Session files untouched for 12 hours are ignored, so a crashed session can't wedge the light on red.
 
 Getting the states _honest_ turned out to be the interesting part. Permission dialogs, tools kicked off in parallel that finish while a prompt is still waiting, plain-text questions that never open a dialog, and long-running commands during which no hooks fire at all—each needed handling so the light never lies to you. The [README](https://github.com/TaulantSela/vibe-semaphore#known-quirks) documents those edge cases if you're curious.
 
